@@ -8,6 +8,10 @@ Info about Cloud Share & Cloud Drive
 - [FAQ](FAQ)
 - [Contact](Contact)
 
+### Login
+
+- [Login](Login)
+- [Login with SSO](Login-with-SSO)
 ### About Our Services
 
 #### Cloud Share
