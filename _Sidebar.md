@@ -25,6 +25,10 @@
 - [Create Docspace](Create-Docspace)
 - [Manage Docspace](Manage-Docspace)
 
+
+### Document History
+
+- [Document History](Document-History)
 ### About Our Services
 
 #### Cloud Share
