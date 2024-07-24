@@ -1,0 +1,18 @@
+Info about Cloud Share & Cloud Drive
+### Navigation
+
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [Cloud Share](Cloud-Share)
+- [Cloud Drive](Cloud-Drive)
+- [FAQ](FAQ)
+- [Contact](Contact)
+
+### About Our Services
+
+#### Cloud Share
+[Cloud Share](Cloud-Share) is our cutting-edge cloud storage solution that provides seamless integration, robust security, and easy file sharing capabilities.
+
+#### Cloud Drive
+[Cloud Drive](Cloud-Drive) offers a reliable and efficient way to store and access your files from anywhere, at any time, with advanced synchronization features.
+
