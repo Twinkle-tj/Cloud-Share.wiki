@@ -15,8 +15,11 @@ Info about Cloud Share & Cloud Drive
 ### Dashboard
 
 - [Dashboard](Dashboard)
+
 ### How to create application?
-- [create application](create application)
+
+- [Create Application](Create-Application)
+
 ### About Our Services
 
 #### Cloud Share
