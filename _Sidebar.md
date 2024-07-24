@@ -23,6 +23,7 @@
 
 - [What is Docspace?](What-is-Docspace)
 - [Create Docspace](Create-Docspace)
+- [Manage Docspace](Manage-Docspace)
 
 ### About Our Services
 
