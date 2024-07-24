@@ -12,6 +12,9 @@ Info about Cloud Share & Cloud Drive
 
 - [Login](Login)
 - [Login with SSO](Login-with-SSO)
+### Dashboard
+
+- [Dashboard](Dashboard)
 ### About Our Services
 
 #### Cloud Share
