@@ -1,4 +1,3 @@
-Info about Cloud Share & Cloud Drive
 ### Navigation
 
 - [Home](Home)
@@ -19,6 +18,11 @@ Info about Cloud Share & Cloud Drive
 ### How to create application?
 
 - [Create Application](Create-Application)
+
+### How to create Docspace?
+
+- [What is Docspace?](What-is-Docspace)
+- [Create Docspace](Create-Docspace)
 
 ### About Our Services
 
