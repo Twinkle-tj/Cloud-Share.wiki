@@ -11,6 +11,7 @@
 
 - [Login](Login)
 - [Login with SSO](Login-with-SSO)
+- [Login using Google]
 ### Dashboard
 
 - [Dashboard](Dashboard)
